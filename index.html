@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Vu à 23 h 47</title>
+<meta name="claude:search" content="Jeu d'enquête narratif en français : un téléphone trouvé sur le banc d'un abribus, une nuit de pluie. On fouille messages, photos, notes et répondeur, on déduit les mots de passe et on reconstitue l'histoire. Illustrations nocturnes, voix et musiques originales. Dans l'esprit de A Normal Lost Phone.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a1a1f">
+<meta property="og:title" content="Vu à 23 h 47"><meta property="og:description" content="Un téléphone allumé, sur le banc d'un abribus. À qui est-il ?"><meta property="og:image" content="photos/abribus.jpg">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icone.png"><link rel="apple-touch-icon" href="icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800&family=Familjen+Grotesk:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Playwrite+FR+Moderne:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/jeu.css">
+</head>
+<body>
+<main id="decor">
+  <section id="titre">
+    <h1>Vu à 23 h 47</h1>
+    <p>Un téléphone allumé, sur le banc d’un abribus. Il pleut. Personne autour.</p>
+    <div class="actions"><button id="ramasser" class="plein">Ramasser le téléphone</button><button id="reprendre" class="creux" hidden>Reprendre la partie</button></div>
+    <p class="petit">Environ une heure, casque conseillé. Cette histoire parle de deuil, d’accident et de la maladie d’Alzheimer.</p>
+  </section>
+  <section id="tel" data-p="basile" hidden aria-label="Téléphone trouvé">
+    <header id="barre"></header>
+    <div id="vue"></div>
+    <div id="notifs" aria-live="polite"></div>
+    <nav id="nav"><button data-a="retour" aria-label="Retour"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button data-a="accueil" aria-label="Accueil"><svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="4"/></svg></button><button data-a="point"><svg viewBox="0 0 24 24"><path d="M5 19l1-4L16 5l3 3L9 18z"/></svg><span>Faire le point</span></button></nav>
+    <svg id="fente" viewBox="0 0 400 800" preserveAspectRatio="xMaxYMin slice" aria-hidden="true"><path d="M400 96L322 128 346 176 284 214 296 262M322 128L250 74 236 0M346 176L400 204M284 214L228 226M322 128L356 60 348 0"/><path class="f" d="M322 128L346 176 284 214ZM322 128L356 60 400 96Z"/></svg>
+  </section>
+  <div id="pensee" role="status" hidden></div>
+</main>
+<section id="fin" hidden></section>
+<script src="js/histoire.js"></script><script src="js/son.js"></script><script src="js/jeu.js"></script>
+</body>
+</html>
