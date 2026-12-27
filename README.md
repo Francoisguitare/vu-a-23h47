@@ -1,21 +1,30 @@
-# Vu à 23 h 47
+# Dernière chance
 
-Un téléphone allumé, sur le banc d'un abribus, une nuit de pluie. À qui est-il ?
+Un téléphone sonne dans la nuit. Tu décroches.
 
-Jeu d'enquête narratif en français, pour téléphone et ordinateur, dans l'esprit de *A Normal Lost Phone* et *Another Lost Phone* (Accidental Queens, sans lien avec le studio). On fouille les messages, les photos, les notes et le répondeur, on déduit les codes, et on reconstitue ce qui s'est passé. Environ une heure. Six fins.
+Jeu d'enquête en français, à jouer sur téléphone ou sur ordinateur : **https://francoisguitare.github.io/vu-a-23h47/**
 
-Thèmes : deuil, accident, maladie d'Alzheimer.
+- Rien à installer, rien à payer, aucun compte.
+- Mets un casque : la musique, les voix et les bruits comptent.
+- La partie s'enregistre toute seule, sur l'appareil.
+- Sur téléphone, « Ajouter à l'écran d'accueil » permet d'y jouer en plein écran.
 
-## Jouer
+Dans l'esprit de *A Normal Lost Phone* et *Another Lost Phone* (Accidental Queens), sans lien avec le studio.
 
-Ouvrir `index.html` dans un navigateur, ou servir le dossier : `python3 -m http.server`. Aucune installation. La partie se sauvegarde sur l'appareil.
+## Attention
 
-## Les fichiers
+Tout ce qui raconte l'histoire est encodé, pour qu'on ne la lise pas par accident en se promenant dans les fichiers. Après avoir joué :
 
-- `js/histoire.js` : tout le texte (messages, courriers, journal, carnet, codes, indices, transcriptions). C'est là qu'on modifie l'histoire. **Attention, il dévoile tout.**
-- `js/jeu.js` : le téléphone, les verrous, la progression, le dernier acte et les fins.
-- `js/son.js` : musique, pluie, voix, bruits d'interface.
-- `outils/musiques.py` : compose et mixe la bande-son (échantillons npm `tonejs-instrument-*-mp3` et banque FluidR3 GM, tous deux sous licence MIT). Les enregistrements bruts des voix ne sont pas dans le dépôt.
-- `outils/scenes.html`, `photos.js`, `grain.py` : dessinent les images du jeu.
+- `python3 outils/ouvre.py` écrit le programme en clair dans `jeu-en-clair.js` ;
+- `atelier/atelier.zip` contient les sources lisibles, de quoi modifier le jeu et tout reconstruire. **Il dévoile tout, dès la première page.**
 
-Voix de synthèse : ElevenLabs.
+## Lancer le jeu chez soi
+
+`python3 -m http.server` dans ce dossier, puis http://localhost:8000.
+
+## Fabrication
+
+- Images : modélisées et rendues pour le jeu avec Blender ; personnages faits avec MakeHuman.
+- Musique et bruitages : composés et calculés pour le jeu, avec la banque de sons Fluid R3 GM (licence MIT).
+- Voix : synthèse ElevenLabs. Toute ressemblance serait fortuite.
+- Polices : Anybody, Radio Canada Big, Covered By Your Grace (licence OFL), Ultra, Permanent Marker, Special Elite (licence Apache 2.0). Voir `polices/LICENCES.txt`.
