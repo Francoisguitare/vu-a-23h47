@@ -9,7 +9,7 @@
 <meta name="theme-color" content="#0d1420"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Dernière chance">
 <link rel="icon" href="icone.png"><link rel="apple-touch-icon" href="icone.png"><link rel="manifest" href="manifest.webmanifest">
 <link rel="preload" href="polices/a.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="polices/r.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/jeu.css?v=b712bf15"><link rel="stylesheet" href="css/ecrans.css?v=9ccad253">
+<link rel="stylesheet" href="css/jeu.css?v=b712bf15"><link rel="stylesheet" href="css/ecrans.css?v=d93c7bed">
 <script>addEventListener('beforeinstallprompt', e => { e.preventDefault(); window.poseur = e; dispatchEvent(new Event('poseur')); });</script>
 </head>
 <body>
@@ -20,7 +20,8 @@
   <div id="barre"><b id="b-heure">22:14</b><span id="b-etat"></span></div>
   <main id="vues"></main>
   <div id="bandeaux" aria-live="polite"></div>
-  <nav id="pied"><button id="retour" aria-label="Retour"></button><button id="maison" aria-label="Accueil"></button><button id="aide" aria-label="Boussole"></button></nav>
+  <button id="guide" type="button" aria-live="polite" hidden></button>
+  <nav id="pied"><button id="retour" aria-label="Retour"></button><button id="maison" aria-label="Accueil"></button><button id="aide" aria-label="Où j’en suis"></button></nav>
   <div id="appel" hidden></div>
   <div id="verre" aria-hidden="true"></div>
 </div></div></div>
@@ -28,6 +29,6 @@
 <section id="cine" hidden></section>
 <p id="sous" aria-live="polite"></p>
 <noscript><p style="position:fixed;inset:0;display:grid;place-items:center;color:#f6e7c6;padding:2rem;text-align:center">Ce jeu a besoin de JavaScript.</p></noscript>
-<script src="js/jeu.js?v=c4cb6f39"></script>
+<script src="js/jeu.js?v=4ed01830"></script>
 </body>
 </html>

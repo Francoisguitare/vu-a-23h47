@@ -7,6 +7,7 @@ Jeu d'enquête en français, à jouer sur téléphone ou sur ordinateur : **http
 - Rien à installer, rien à payer, aucun compte.
 - Mets un casque : la musique, les voix et les bruits comptent.
 - La partie s'enregistre toute seule, sur l'appareil.
+- Une petite main rouge, en bas de l'écran, montre toujours la suite. Touche-la, elle t'y emmène.
 - Sur téléphone, « Ajouter à l'écran d'accueil » permet d'y jouer en plein écran.
 
 Dans l'esprit de *A Normal Lost Phone* et *Another Lost Phone* (Accidental Queens), sans lien avec le studio.
